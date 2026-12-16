@@ -33,10 +33,67 @@ Publish the website in the given URL.
 Figma
 
 ## CODE:
+```
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="globals.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="android-compact" ><img class="image" src="img/image-2.png" />
+<img class="img" src="img/image-1.png" /></div>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="globals.css">
+<link rel="stylesheet" href="styleguide.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="android-compact" ><img class="image" src="img/image-3.png" />
+<div class="text-link-list-item" ><div class="list-item" ></div></div>
+<div class="text-list" ><img class="slot" src="img/slot.svg" /></div>
+<div class="div" ><img class="slot" src="img/image.svg" /></div></div>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="globals.css">
+<link rel="stylesheet" href="styleguide.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="android-compact" ><img class="image" src="img/image-4.png" />
+<div class="search" ><div class="text-wrapper" >Enter Your Address</div></div>
+<div class="div" ><div class="text-wrapper" >Value</div></div>
+<div class="input-chip" ><div class="state-layer" ><div class="label-text" >NAME:</div></div></div>
+<div class="state-layer-wrapper" ><div class="label-text-wrapper" ><div class="label-text" >ADDRESS:</div></div></div>
+<div class="div-wrapper" ><div class="state-layer" ><div class="label-text" >PHONE NO:</div></div></div>
+<div class="input-chip-2" ><div class="state-layer" ><div class="label-text" >AGE:</div></div></div>
+<div class="div" ><div class="text-wrapper" >Value</div></div>
+<div class="div" ><input class="value" placeholder="Enter Your Name" type="text" /></div>
+<div class="search-2" ><div class="text-wrapper" >Enter Your Phone No</div></div>
+<div class="search-3" ><input class="value" placeholder="Enter Your Age" type="number" /></div></div>
+</body>
+</html>
+```
+
 
 
 ## OUTPUT:
-
+<img width="1549" height="960" alt="exp 9 pic" src="https://github.com/user-attachments/assets/3b406fca-db9d-4a51-881c-82b16d145747" />
 
 ## RESULT:
 The program to design, develop and deploy a web application for event registration is completed successfully.
